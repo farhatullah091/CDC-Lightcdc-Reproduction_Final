@@ -1,0 +1,6 @@
+Architecture,Runs,Accuracy_mean_percent,Accuracy_SD_percent,Precision_mean_percent,Precision_SD_percent,Recall_mean_percent,Recall_SD_percent,F1_mean_percent,F1_SD_percent,Mean_best_epoch
+LightCDC,5,87.77,0.26,87.82,0.26,87.77,0.26,87.77,0.26,13.4
+ShuffleNetV2_x0_5,5,86.80,0.05,86.81,0.06,86.80,0.05,86.80,0.05,50.0
+MobileNetV2,5,85.39,0.18,85.43,0.19,85.39,0.18,85.39,0.18,12.4
+EfficientNet_B0,5,86.57,0.38,86.61,0.37,86.57,0.38,86.57,0.38,20.0
+GoogleNet,5,81.09,0.24,81.13,0.24,81.09,0.24,81.08,0.24,23.6

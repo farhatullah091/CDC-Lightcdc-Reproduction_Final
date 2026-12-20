@@ -1,0 +1,8 @@
+Condition,Accuracy_mean_percent,Accuracy_SD_percent,Delta_vs_baseline_points,Paired_t_test_p
+Baseline_all_labels,87.77,0.26,0.00,
+Remove_all_flagged,87.85,0.15,0.08,0.554
+Random_remove_same_count_all,88.21,0.41,0.44,0.169
+Remove_strong_flags,88.02,0.29,0.25,0.138
+Random_remove_same_count_strong,88.26,0.25,0.49,0.001
+Relabel_strong_flags,87.98,0.46,0.21,0.120
+Downweight_all_flagged_w_0_3,87.78,0.30,0.01,0.890

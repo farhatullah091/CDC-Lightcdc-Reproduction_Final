@@ -1,0 +1,5 @@
+set,group,images,unsure,decided,judged_wrong,wrong_rate_percent,CI95_low_percent,CI95_high_percent
+train,CL_flagged,77,1,76,42,55.3,44.1,65.9
+train,unflagged_control,77,1,76,16,21.1,13.4,31.5
+test,CL_flagged,52,0,52,33,63.5,49.9,75.2
+test,unflagged_control,52,0,52,12,23.1,13.7,36.1
